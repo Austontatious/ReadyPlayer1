@@ -1,0 +1,20 @@
+profile_name: "Generic Mobile Dual Stick"
+version: 1
+screen:
+  width: 1920
+  height: 1080
+
+touch:
+  left_stick_region: {x0: 0.08, y0: 0.60, x1: 0.32, y1: 0.92}
+  right_stick_region: {x0: 0.68, y0: 0.60, x1: 0.92, y1: 0.92}
+  buttons:
+    A: {x: 0.88, y: 0.78}
+    B: {x: 0.82, y: 0.66}
+    X: {x: 0.76, y: 0.78}
+    Y: {x: 0.82, y: 0.90}
+  dpad:
+    enabled: false
+  deadzone: 0.12
+  stick_max_radius: 0.35
+  tap_duration_ms: 80
+  drag_duration_ms: 120

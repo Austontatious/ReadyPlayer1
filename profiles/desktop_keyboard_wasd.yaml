@@ -1,0 +1,16 @@
+profile_name: "Desktop WASD"
+version: 1
+keyboard:
+  stick_to_wasd:
+    deadzone: 0.2
+    up: "W"
+    down: "S"
+    left: "A"
+    right: "D"
+  buttons:
+    A: "SPACE"
+    B: "ESC"
+    X: "E"
+    Y: "R"
+    START: "ENTER"
+    SELECT: "TAB"

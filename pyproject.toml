@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readyplayer1"
+version = "0.1.0"
+description = "Agentic playtester framework for in-process and computer-use game testing"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "ReadyPlayer1" }]
+dependencies = [
+  "python-dotenv>=1.0",
+  "pyyaml>=6.0",
+]
+
+[project.scripts]
+r1 = "readyplayer1.cli:main"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+]
+computer_use = [
+  "mss>=9.0",
+  "pynput>=1.7",
+  "opencv-python>=4.9",
+]
+openai = [
+  "openai>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["readyplayer1*"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
